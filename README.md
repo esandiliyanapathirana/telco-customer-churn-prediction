@@ -62,4 +62,4 @@ Python, pandas, NumPy, scikit-learn, Matplotlib, Seaborn, Jupyter Notebook
 ## Author
 
 Esandi Liyanapathirana
-BSc (Hons) Artificial Intelligence and Data Science, Informatics Institute of Technology (IIT), Colombo
+
